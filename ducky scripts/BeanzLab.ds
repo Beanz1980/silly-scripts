@@ -1,0 +1,8 @@
+REM Beanz Lab script in DuckyScript
+DELAY 1000
+GUI r
+DELAY 500
+STRING xfce4-terminal
+ENTER
+DELAY 500
+STRING Get Beanz Labbed

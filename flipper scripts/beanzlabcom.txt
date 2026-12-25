@@ -1,0 +1,10 @@
+REM Open beanzlab.us
+DELAY 1000
+GUI r 
+DELAY 600
+STRING brave
+ENTER
+ENTER
+DELAY 2000
+STRING beanzlab.us
+ENTER
