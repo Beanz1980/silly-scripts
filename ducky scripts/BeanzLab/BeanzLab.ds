@@ -1,0 +1,15 @@
+REM Beanz Lab script in DuckyScript
+REM DELAY sets how long the program delays in miliseconds
+REM 1000 ms = 1 sec
+DELAY 1000
+REM GUI is the windows key or equivilant
+REM adding "r" opens app search
+GUI r
+DELAY 500
+REM You need a delay to let it open before typing
+STRING xfce4-terminal
+REM This opens my terminal but can be changed to match what your terminal is
+ENTER
+DELAY 500
+REM This line is editable to print what you want
+STRING Get Beanz Labbed

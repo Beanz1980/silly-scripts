@@ -1,8 +1,0 @@
-REM This acts as a test of the dongle
-DISPLAY_TEXT 0 0 one
-DELAY 2000
-LED_R
-DISPLAY_TEXT 0 20 two
-DELAY 2000
-LED_OFF
-DISPLAY_TEXT 0 40 three

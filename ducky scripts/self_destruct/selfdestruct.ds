@@ -1,0 +1,19 @@
+DISPLAY_PNG /bomb.png
+REM This displays the self destruct image on the screen
+LED_R
+REM Turns the LED red
+DELAY 500
+LED_OFF
+DELAY 500
+LED_R
+DELAY 500
+LED_OFF
+DELAY 500
+LED_R
+DELAY 500
+LED_OFF
+REM A different way to open the terminal besides GUI r
+REM works on my laptop but you may need to do it a different way
+CONTROL ALT t
+DELAY 2000
+STRINGLN reboot
