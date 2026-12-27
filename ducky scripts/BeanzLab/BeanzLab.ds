@@ -7,7 +7,7 @@ REM adding "r" opens app search
 GUI r
 DELAY 500
 REM You need a delay to let it open before typing
-STRING xfce4-terminal
+STRING terminal
 REM This opens my terminal but can be changed to match what your terminal is
 ENTER
 DELAY 500

@@ -1,0 +1,11 @@
+REM Gives a delay to let the computer accept the flipper as a keyboard
+DELAY 1000
+REM cmnd+r to open the app finder
+GUI r 
+DELAY 500
+REM Opens the terminal
+STRING terminal
+ENTER
+DELAY 500
+REM Types a message
+STRING Get Beanz Labbed boi

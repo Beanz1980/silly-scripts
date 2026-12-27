@@ -2,9 +2,12 @@ REM Open beanzlab.us
 DELAY 1000
 GUI r 
 DELAY 600
+REM Searches for browser
 STRING brave
+REM It didn't work when I only pressed enter once
 ENTER
 ENTER
+REM Waits for it all to open
 DELAY 2000
 STRING beanzlab.us
 ENTER
