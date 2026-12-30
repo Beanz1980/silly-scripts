@@ -1,0 +1,17 @@
+REM Opens a rick roll
+REM Waits for the computer to accept
+REM the flipper as a keyboard
+DELAY 1000
+REM Turns volume all the way up
+MEDIA VOLUME_UP
+REPEAT 50
+DELAY 500
+GUI r
+DELAY 500
+REM Rick Roll
+STRING https://www.youtube.com/watch?v=s5Z1CUC2qTo&list=RDs5Z1CUC2qTo
+ENTER
+REM Gives the video a second to load
+DELAY 10000
+REM f makes it fullscreen on youtube
+f
