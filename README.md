@@ -1,6 +1,9 @@
 # Beanz Lab Silly Scripts
 Most of this is just me messing around and learning how to script. I am learning a lot and I put tidbits in the README's
-as well as in comments in the code that detail what things do and which lines can/need to be changed for the script to work.
+as well as in comments in the code that detail what things do and which lines can/need to be changed for the script to work. 
+I would like to put it out there, I wrote these all on Arch Linux and all of these scripts worked ON MY MACHINE an there is 
+no guarentee they will work on yours. I also generalized a lof of the commands so you will need to comb through these scripts
+and replace the necesarry elements. All in all, these scripts ARE NOT PLUG AN PLAY
 
 ## Hardware
 These scripts are written for two different devices. [USB Army Knife](https://github.com/i-am-shodan/USBArmyKnife) which is a

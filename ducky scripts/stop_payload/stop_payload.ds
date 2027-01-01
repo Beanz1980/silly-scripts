@@ -1,0 +1,24 @@
+REM Stops current payload, turns off LED, and clears the screen
+DISPLAY_CLEAR
+DISPLAY_TEXT 0 0 Clearing...
+REM This is only here to let the user read the screen
+DELAY 2000
+REM Opens terminal
+GUI r
+DELAY 500
+STRINGLN terminal
+DELAY 500
+REM Unmounts the drive if it was being used
+STRINGLN udisksctl unmount -b /dev/sdb1
+DELAY 500
+REM Clears terminal history
+STRINGLN history -c && history -w
+REM This force closes every instance of a terminal
+REM to cover tracks. This may need to be changed for
+REM your target system
+STRINGLN pkill -9 terminal
+REM Turns off display and LED
+DISPLAY_CLEAR
+TFT_OFF
+LED_OFF
+REM Done!

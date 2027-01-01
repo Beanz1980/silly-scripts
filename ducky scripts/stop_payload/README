@@ -1,0 +1,5 @@
+This script canceles whatever was running and turns everything off. This was
+explicitley designed to replace the stop payload and clear screen script that
+came with the USB Army Knife because that one never works for me. This one is also 
+more robust as it ejects and powers off the drive if it acting as a drive at the 
+moment.

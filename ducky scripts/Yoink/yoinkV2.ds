@@ -39,7 +39,7 @@ DISPLAY_CLEAR
 DISPLAY_TEXT 0 0 Ejecting and cleaning up...
 REM This ejects/unmounts the drive
 STRINGLN udisksctl unmount -b /dev/sdb1
-REM The storage drive must be powered off before it can be pulled
+REM You don't have to actually power it off, this line is optional
 STRINGLN udisksctl power-off -b /dev/sdb
 REM This clears the terminal history
 STRINGLN history -c && history -w

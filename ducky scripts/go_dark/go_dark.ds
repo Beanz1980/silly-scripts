@@ -1,0 +1,4 @@
+REM Turns the screen off
+TFT_OFF
+REM Turns the LED off
+LED_OFF
