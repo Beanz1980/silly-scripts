@@ -3,7 +3,13 @@ Most of this is just me messing around and learning how to script. I am learning
 as well as in comments in the code that detail what things do and which lines can/need to be changed for the script to work. 
 I would like to put it out there, I wrote these all on Arch Linux and all of these scripts worked ON MY MACHINE an there is 
 no guarentee they will work on yours. I also generalized a lof of the commands so you will need to comb through these scripts
-and replace the necesarry elements. All in all, these scripts ARE NOT PLUG AN PLAY
+and replace the necesarry elements. All in all, these scripts ARE NOT PLUG AND PLAY.
+
+## Liability Notice
+I made this repository public to teach and administer scripting tools. These scripts are tools meant for silly things and learning,
+so please keep it that way. That being said, I (Beanz) nor Beanz Lab and its affiliates are responsible for anything nefarious that
+that happens with these scripts. Don't be that guy, be smart about what your doing and to who, and YOU take responsibility for YOUR
+actions. Enough said, go bonkers and flip the world!
 
 ## Hardware
 These scripts are written for two different devices. [USB Army Knife](https://github.com/i-am-shodan/USBArmyKnife) which is a
